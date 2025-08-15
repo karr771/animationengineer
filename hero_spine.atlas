@@ -1,0 +1,48 @@
+
+hero_spine.png
+size: 901,398
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hat
+  rotate: false
+  xy: 528, 2
+  size: 190, 190
+  orig: 191, 191
+  offset: 1, 0
+  index: -1
+head
+  rotate: false
+  xy: 764, 235
+  size: 135, 161
+  orig: 135, 161
+  offset: 0, 0
+  index: -1
+light_back
+  rotate: true
+  xy: 720, 32
+  size: 160, 158
+  orig: 160, 158
+  offset: 0, 0
+  index: -1
+light_hat
+  rotate: false
+  xy: 528, 194
+  size: 234, 202
+  orig: 234, 202
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 764, 194
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+Шар 1
+  rotate: true
+  xy: 2, 10
+  size: 386, 524
+  orig: 387, 525
+  offset: 0, 0
+  index: -1
